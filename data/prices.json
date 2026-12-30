@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-30T15:28:06.965235+08:00",
+  "updated_at": "2026-12-30T23:25:20.016929+08:00",
   "spot": {
-    "usd_per_oz": 2077.54,
-    "usd_hkd": 7.8377,
-    "hkd_per_gram": 523.51,
-    "hkd_per_tael": 19594.63
+    "usd_per_oz": 2071.18,
+    "usd_hkd": 7.8416,
+    "hkd_per_gram": 522.17,
+    "hkd_per_tael": 19544.36
   },
   "retailers": {
     "ctf": {
